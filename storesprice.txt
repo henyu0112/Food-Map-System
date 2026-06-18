@@ -1,0 +1,238 @@
+Store: Inns House
+Nasi_Lemak 6.90
+Prawn_Fried_Rice 13.90
+Curry_Chicken_Nasi_Lemak 14.90
+Grilled_Chicken_Chop_Rice 14.90
+Signature_Wantan_Mee_(dry/soup) 13.90
+Prawn_Dumpling_Wantan_Noodles_(dry/soup) 12.90
+Char_Siew_&_Prawn_Wantan_Mee_(dry/soup) 11.90
+Curry_Chicken_Wantan_Mee 10.90
+Sour_Plum_Calamansi_Juice 5.90
+Carrot_Milk 5.90
+
+Store: Wallace Burger
+Secret_Chicken_Burger 13.70
+Spicy_Chicken_Wrap 13.70
+Roasted_Spring_Chicken 31.70
+Royale_Crispy_Chicken 17.90
+Juicy_Crispy_Spring_Chicken 31.70
+Purple_Sweet_Potato_Fingers 7.30
+Crunchy_Potato_Balls 7.30
+Onion_hash_Browns 7.30
+Chicken_Nuggets 7.30
+Secret_Grilled_Chicken_Wings 7.30
+
+Store: Snowey Ice
+Bingsu_with_3_Toppings 12.90
+Bingsu_with_5_Toppings 14.90
+Snow_Fungus_Longan 4.90
+Longan_Jelly 4.90
+Jasmine_Tea 3.00
+Arno_White_Taro_Ball 10.90
+Explosion_Glutinous_Rice_Cake_(Yogurt) 9.90
+Glutinous_Rice_Cake_(Dipping_Black_Suger) 9.90
+Explosion_Glutinous_Rice_Cake_(Brown_Sugar) 9.90
+Grass_Jelly_+_Taro_Balls 9.90
+
+Store: Mix & Fuse
+Curry_Beyond_Meat_Ricebowl 15.90
+Honey_Butter_Chicken_Ricebowl 14.90
+Thai_Style_Beyond_Meat_Ricebowl 15.90
+Black_Pepper_Beyond_Meat_Ricebowl 15.90
+Kimci_Beyond_Meat_Ricebowl 15.90
+Spicy_Chicken_Ricebowl 15.90
+Tomato_Salsa_Chicken_Chop_Ricebowl 15.90
+Curry_Chicken_Chop_Ricebowl 15.90
+Grilled_Teriyaki_Chicken_Ricebowl 15.90
+Wedges_+_Nuggets 10.00
+
+Store: Blackboard Cafe
+Mongolian_Chicken_with_Rice 14.90
+Sewwt_&_Sour_Chicken_with_Rice 14.90
+Mongolian_Fish_with_Rice 14.90
+Lemon_Chicken_with_Rice 14.90
+Chicken_Maryland 25.90
+Fried_Chicken_Chop_with_Cabonara_Spaghetti 23.90
+Fish_&_Chips 21.90
+Grilled_Chicken_Chop_with_Baked_Cheese 26.90
+Kiwi_Fruit_Tea 7.90
+Oolong_Green_Tea 5.90
+
+Store: Burger King
+Fish_N_Crisp_Burger 8.50
+Chick_N_Crisp_Burger 7.30
+Long_Chicken_Burger 10.20
+Tendercrisp_Burger 12.95
+Tendergrill_Burger 12.20
+Cheeseburger 8.50
+Double_Cheeseburger 12.60
+Whopper_Jr 8.90
+Whopper 14.90
+Single_BBQ_Beafacon 11.30
+
+Store: Wei Duo Mei Food Sdn Bhd
+Hang_Zhou_Xiao_Long_Bao_(6_pcs) 7.00
+Steamed_Dumplings_(8_pcs) 8.00
+Tasty_Wonton_(8_pcs) 6.00
+Hot_and_Sour_Rice_Noodle 8.00
+Fried_Noodles_with_Egg 10.00
+Fried_Rice_with_Egg 8.00
+Pork_Bone_Soup_Noodle 12.00
+Griddle-Cooked_Fat_Intestines 26.80
+
+Store: Kedai Makanan Dan Minuman Yow kee
+Char_Siew_Rice 11.90
+Roasted_Chicken_Wing 11.90
+Roasted_Chicken_Breast 11.90
+Roasted_Chicken_Thigh 11.90
+Roasted_Siew_York 14.90
+Roasted_Drumstick 11.90
+Teh_O 5.90
+Milo 7.90
+Kopi 6.90
+Cham 6.90
+
+Store: Infinity.Co
+Signature_Braised_Pork_Handmade_Noodle 14.90
+Cheese_Cheese_Egg_Crepe 8.90
+Cheese_Ham_Egg_Crepe 8.90
+Cheesy_Chicken_Floss_Egg_Crepe 8.90
+Handmade_Hamburger_Rice(Sweet/Sour_Sauce) 18.90
+Japanese_Teriyaki_Chicken_Chop_Udon 20.90
+Japanese_Curry_Chicken_Chop_Omurice 22.90
+Japanese_Crispy_Chicken_Chop_Soup_Udon 19.90
+Classic_Mee_Suah 12.90
+Signature_Braised_Pork_Rice 14.90
+
+Store: BingXue
+Strawberry_Sundae 6.00
+Chocolate_Sundae 6.00
+Brown_Suger_Bubble_Tea 6.50
+Honey_Peach_Milk_Tea 8.00
+Iced_Passion_Fruit 7.00
+Lemon_Black_Tea 4.99
+Grape_Bucket 12.00
+Mango_Coconut_Milk 9.00
+Honey_Peach_Coconut_Milk 9.00
+Mango_Milkshake 6.00
+
+Store: Taiwan Tea House
+Taiwanese_Salt_Pepper_Chicken_Rice 13.90
+Taiwanese_Signature_Braised_Pork_Rice 9.90
+Cheesy_Crispy_Chicken_Rice 17.90
+Chicken_Chop_Mee_Sua 15.90
+Oyster_Mee_Sua 12.90
+Black_Pepper_Spaghetti 13.90
+Taiwanese_Signature_Braised_Homemade_Noodles 12.90
+Home-Made_Dumplings 8.90
+Brown_Sugar_Ginger_Tea 5.90
+Longan_Red_Jujube 5.90
+
+Store: Happy Thai Kitchen
+Belacan_Fried_Rice 19.90
+Tomyam_Fried_Rice 15.90
+Thai_Style_Fried_Rice 13.90
+Green_Curry_Fried_Rice 15.90
+Kailan_Crispy_Pork_Rice 15.90
+Pad_Thai 15.90
+Fried_Mama_Mee 15.90
+Stir_Fried_Noodles 14.90
+Kangkung_Belacan 15.90
+Bittergourd_Egg 17.90
+
+Store: Taiwan Dami
+Braised_Beef_Soup_Noodles 20.90
+Pork_Dumpling_Soup_Noodle 11.90
+Taiwanese_Sun_Bei_Chicken_Rice 26.90
+Ma_Po_To_Fu_Rice 20.90
+Sweet_&_Sour_Chicken_Bento 17.90
+SAN_PIN_Bento 19.90
+Fried_Chicken_Chop_with_Black_Pepper_Sauce_Bento 17.90
+Braised_Pork_PAI_KU_Rice 20.90
+Jasmine_Green_Tea 3.00
+Lemon_AiYu_Jelly 1.90
+
+Store: Mixue
+Classical_Milk_Tea 5.00
+Ice_Cream_Hazelnut_Latte 5.50
+Creamy_Mango_Boba 7.00
+Passion_Fruit_Bubble_Tea 6.00
+Peach_Mi-Shake 5.00
+Kiwi_Jasmine_Tea 5.00
+Super_Boba_Sundae 5.00
+MIXUE_Ice_Cream 2.00
+Fresh_Lemonade 3.00
+O-CoCo_Milk_Tea 6.00
+
+Store: KFC
+3pc_Portuguese_Egg_Tart 5.50
+Snaker_Box 16.49
+Snack_Plate_(NO_DRINK) 18.99
+1pc_Rice_Combo 15.99
+Spicy_Mala_Burger_Combo 14.88
+Zinger_Classic_Combo 19.99
+Colonel_Classic_Combo 15.49
+6pc_Nuggets_Combo 15.99
+Loaded_Cheezy_Fries 8.99
+Cheezy_Wedges_(L) 8.99
+
+Store: ZUS COFFEE
+White_Peach_Oolong_Lemonade 24.90
+Matcha_Latte 33.90
+Spanish_Latte 11.20
+Ceo_Latte 9.90
+Zus_Signature_Curry_Puff 3.90
+Chicken_Slice_&_Cheese_Bagel 10.90
+Chocolate_Roll 8.50
+Pearl_White_Sugar 6.90
+Tom_Yum_Chicken_Puff 3.90
+Big_Brekkie_Croissant 10.90
+
+Store: Ma Zi Mian
+Pork_Noodle_Soup 10.50
+Curry_Mee 11.50
+Prawn_Mee 12.50
+Spicy_Noodle 11.50
+Lobak 10.00
+Kopi 2.60
+Cam 2.60
+Milo 3.70
+Barli 2.50
+Soya_Cincau 4.50
+
+Store: Claymug Coffee
+Claypot_Hainan_Cha_(Cold) 6.50
+Claypot_Kopi_(Hot) 5.50
+Claypot_Kopi_(Cold) 6.50
+Claypot_Kopi_'O'_(Cold) 6.50
+Teh_(Cold) 6.50
+Teh_O_(Cold) 5.90
+Hor_Kar_Sai_(Cold) 6.90
+Nasi_Lemak 2.80
+Butter_Kaya_Croissant 6.00
+Half_Boiled_Eggs 3.00
+
+Store: Asian Food Recipe
+Smoky_Sauce_Chicken_Chop_with_Salad 9.50
+Fried_Chicken_with_Spaghetti 8.00
+Black_Pepper_Spaghetti_with_Chicken_Chop 11.00
+Grilled_Chicken_Chop 12.00
+Cheesy_Grill_Chicken_Chop 12.00
+Chicken_Maryland 12.00
+Fish_&_Chip 11.50
+Nacho_Cheese_Grilled_Chicken_Chop 12.00
+Maryland_Fish_with_Fried_Rice 9.50
+Hawaii_Chicken_with_Fried_Chicken 9.50
+
+Store: Sin Hing Long Sabah Pork Noodle
+Sabah_Pork_Noodle_(Dry) 11.80
+Sabah_Pork_Noodle_(Soup) 11.80
+Fishball_Noodle_(Dry) 11.80
+Fishball_Noodle_(Soup) 11.80
+Mixed_Soup 11.80
+Meat_Soup 9.50
+Tendon_Soup 9.50
+Fried_Fu_with_Fish_Pasta 9.90
+Iced_Honey_Lemon 4.50
+Pumpkin_Barley 3.50
+
